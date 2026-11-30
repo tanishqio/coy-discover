@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "install:all": "npm install && npm install --prefix client",
+    "install:all": "npm install && cd client && npm install",
     "server": "node --watch server/index.js",
-    "client": "npm run dev --prefix client",
+    "client": "cd client && npm run dev",
     "start": "node server/index.js",
     "reset": "node server/reset.js"
   },
