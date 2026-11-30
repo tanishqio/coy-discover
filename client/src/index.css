@@ -137,6 +137,91 @@ body {
   color: var(--muted);
 }
 
+.swipe {
+  position: absolute;
+  inset: 0;
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.swipe:active {
+  cursor: grabbing;
+}
+
+.swipe.behind {
+  transform: scale(0.95) translateY(12px);
+  pointer-events: none;
+}
+
+.swipe.leaving {
+  opacity: 0;
+}
+
+.hint {
+  position: absolute;
+  top: 24px;
+  z-index: 1;
+  padding: 4px 12px;
+  border: 3px solid;
+  border-radius: 8px;
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  pointer-events: none;
+}
+
+.hint-like {
+  left: 20px;
+  color: #19b36b;
+  transform: rotate(-12deg);
+}
+
+.hint-pass {
+  right: 20px;
+  color: #e5484d;
+  transform: rotate(12deg);
+}
+
+.error {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #d6334a;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+.action {
+  min-width: 120px;
+  padding: 12px 24px;
+  border: 2px solid #dcd8e6;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  background: #fff;
+  cursor: pointer;
+}
+
+.action.like {
+  border-color: var(--accent);
+  color: #fff;
+  background: var(--accent);
+}
+
+.action:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
 .tab-bar {
   position: fixed;
   bottom: 0;
