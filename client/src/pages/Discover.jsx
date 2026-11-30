@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { getFeed, postSwipe } from '../api.js'
 import ProfileCard from '../components/ProfileCard.jsx'
+import MatchModal from '../components/MatchModal.jsx'
 
 const SWIPE_DISTANCE = 100
 const FLING_SPEED = 0.5 // px per ms
@@ -21,6 +22,7 @@ function Discover() {
   const [dragX, setDragX] = useState(0)
   const [dragging, setDragging] = useState(false)
   const [leaving, setLeaving] = useState(null) // 'like' or 'pass' while the card flies off
+  const [match, setMatch] = useState(null)
   // A ref, not state, so two clicks in the same tick can't both get through.
   const busy = useRef(false)
   const dragStart = useRef(null)
@@ -41,8 +43,9 @@ function Discover() {
     setError('')
 
     try {
-      await Promise.all([postSwipe(current.id, action), wait(FLY_MS)])
+      const [result] = await Promise.all([postSwipe(current.id, action), wait(FLY_MS)])
       setProfiles((list) => list.slice(1))
+      if (result.match) setMatch(result.profile)
     } catch (err) {
       // 409 means the server already has this swipe, so the card can go.
       if (err.status === 409) setProfiles((list) => list.slice(1))
@@ -144,6 +147,8 @@ function Discover() {
           </button>
         </div>
       )}
+
+      {match && <MatchModal profile={match} onClose={() => setMatch(null)} />}
     </div>
   )
 }
