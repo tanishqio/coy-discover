@@ -136,7 +136,15 @@ function Discover() {
             ),
           )}
         {loading && <p className="notice">Loading…</p>}
-        {!loading && !current && !error && <p className="notice">No one new right now.</p>}
+        {!loading && !current && !error && (
+          <div className="empty">
+            <h2>You're all caught up</h2>
+            <p>You've seen everyone for now. Your matches are saved in Matches.</p>
+            <Link to="/discover/matches" className="action like">
+              See matches
+            </Link>
+          </div>
+        )}
       </div>
 
       {error && <p className="error">{error}</p>}

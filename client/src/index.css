@@ -339,6 +339,10 @@ body {
   color: var(--muted);
 }
 
+.deck .empty {
+  margin: auto;
+}
+
 .match-list {
   margin: 0;
   padding: 0;

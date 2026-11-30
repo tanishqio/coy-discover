@@ -6,7 +6,8 @@
     "install:all": "npm install && npm install --prefix client",
     "server": "node --watch server/index.js",
     "client": "npm run dev --prefix client",
-    "start": "node server/index.js"
+    "start": "node server/index.js",
+    "reset": "node server/reset.js"
   },
   "dependencies": {
     "express": "^5.3.0"
