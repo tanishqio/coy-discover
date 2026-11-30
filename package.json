@@ -1,0 +1,14 @@
+{
+  "name": "coy-discover",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix client",
+    "server": "node --watch server/index.js",
+    "client": "npm run dev --prefix client",
+    "start": "node server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
