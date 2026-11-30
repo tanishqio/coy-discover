@@ -4,6 +4,12 @@ export async function getFeed() {
   return res.json()
 }
 
+export async function getMatches() {
+  const res = await fetch('/matches')
+  if (!res.ok) throw new Error('Could not load matches')
+  return res.json()
+}
+
 export async function postSwipe(profileId, action) {
   const res = await fetch('/swipe', {
     method: 'POST',

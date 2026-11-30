@@ -199,6 +199,7 @@ body {
 }
 
 .action {
+  display: inline-block;
   min-width: 120px;
   padding: 12px 24px;
   border: 2px solid #dcd8e6;
@@ -206,6 +207,8 @@ body {
   font: inherit;
   font-size: 16px;
   font-weight: 700;
+  text-align: center;
+  text-decoration: none;
   color: var(--ink);
   background: #fff;
   cursor: pointer;
@@ -307,4 +310,66 @@ body {
 .match-text {
   margin: 0 0 20px;
   color: var(--muted);
+}
+
+.header-link {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--accent);
+  background: #ffe8f0;
+  text-decoration: none;
+}
+
+.empty {
+  margin: 48px auto 0;
+  max-width: 300px;
+  text-align: center;
+}
+
+.empty h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.empty p {
+  margin: 0 0 20px;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.match-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.match-list li {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eeebf3;
+}
+
+.match-list img {
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.match-list div {
+  min-width: 0;
+}
+
+.match-list p {
+  margin: 2px 0 0;
+  font-size: 14px;
+  color: var(--muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }

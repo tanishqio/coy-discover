@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import { getFeed, postSwipe } from '../api.js'
 import ProfileCard from '../components/ProfileCard.jsx'
 import MatchModal from '../components/MatchModal.jsx'
@@ -99,6 +100,9 @@ function Discover() {
     <div className="discover">
       <header className="page-header">
         <h1 className="page-title">Discover</h1>
+        <Link to="/discover/matches" className="header-link">
+          ♥ Matches
+        </Link>
       </header>
 
       <div className="deck">

@@ -58,6 +58,17 @@ app.post('/swipe', (req, res) => {
   res.json({ match: false })
 })
 
+app.get('/matches', (req, res) => {
+  const db = readDb()
+  // Newest match first. Only ids in matches are used, never likedBy.
+  const matches = db.matches
+    .map((m) => db.profiles.find((p) => p.id === m.profileId))
+    .filter(Boolean)
+    .reverse()
+    .map(publicProfile)
+  res.json({ matches })
+})
+
 // Bad JSON in the body ends up here; answer with JSON instead of an HTML page.
 app.use((err, req, res, next) => {
   res.status(err.status || 500).json({ error: err.status ? 'Invalid request body' : 'Server error' })
