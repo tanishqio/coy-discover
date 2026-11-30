@@ -1,0 +1,315 @@
+{
+  "currentUser": {
+    "id": "user-1",
+    "name": "Alex",
+    "age": 24,
+    "photo": "https://i.pravatar.cc/400?img=12",
+    "bio": "Product person by day, amateur baker by night.",
+    "city": "Gurgaon",
+    "interests": ["music", "hiking", "baking"]
+  },
+  "profiles": [
+    {
+      "id": "p1",
+      "name": "Meera",
+      "age": 23,
+      "photo": "https://i.pravatar.cc/400?img=5",
+      "bio": "Film nerd who will judge you by your Letterboxd.",
+      "city": "Delhi",
+      "college": "Miranda House",
+      "interests": ["films", "coffee", "poetry"]
+    },
+    {
+      "id": "p2",
+      "name": "Aarav",
+      "age": 25,
+      "photo": "https://i.pravatar.cc/400?img=11",
+      "bio": "Weekend trekker. Weekday spreadsheet wizard.",
+      "city": "Bangalore",
+      "interests": ["trekking", "startups", "chess"]
+    },
+    {
+      "id": "p3",
+      "name": "Ananya",
+      "age": 22,
+      "photo": "https://i.pravatar.cc/400?img=9",
+      "bio": "Final year design student. I sketch strangers on the metro.",
+      "city": "Mumbai",
+      "college": "NID",
+      "interests": ["sketching", "metro rides", "indie music"]
+    },
+    {
+      "id": "p4",
+      "name": "Kabir",
+      "age": 26,
+      "photo": "https://i.pravatar.cc/400?img=13",
+      "bio": "Guitarist in a band nobody has heard of yet.",
+      "city": "Pune",
+      "interests": ["guitar", "gigs", "street food"]
+    },
+    {
+      "id": "p5",
+      "name": "Ishita",
+      "age": 24,
+      "photo": "https://i.pravatar.cc/400?img=16",
+      "bio": "Dog mom, chai snob, terrible at replying on time.",
+      "city": "Gurgaon",
+      "interests": ["dogs", "chai", "yoga"]
+    },
+    {
+      "id": "p6",
+      "name": "Rohan",
+      "age": 23,
+      "photo": "https://i.pravatar.cc/400?img=14",
+      "bio": "Coding at night, cricket in the morning.",
+      "city": "Hyderabad",
+      "college": "IIIT Hyderabad",
+      "interests": ["cricket", "coding", "anime"]
+    },
+    {
+      "id": "p7",
+      "name": "Diya",
+      "age": 21,
+      "photo": "https://i.pravatar.cc/400?img=20",
+      "bio": "Debate team captain. Yes, I will argue about pineapple on pizza.",
+      "city": "Delhi",
+      "college": "St. Stephen's",
+      "interests": ["debating", "pizza", "podcasts"]
+    },
+    {
+      "id": "p8",
+      "name": "Vihaan",
+      "age": 27,
+      "photo": "https://i.pravatar.cc/400?img=15",
+      "bio": "Architect who spends too long looking at buildings.",
+      "city": "Ahmedabad",
+      "interests": ["architecture", "photography", "cycling"]
+    },
+    {
+      "id": "p9",
+      "name": "Sara",
+      "age": 25,
+      "photo": "https://i.pravatar.cc/400?img=21",
+      "bio": "Marine biology dropout, still obsessed with octopuses.",
+      "city": "Goa",
+      "interests": ["scuba", "beaches", "documentaries"]
+    },
+    {
+      "id": "p10",
+      "name": "Arjun",
+      "age": 24,
+      "photo": "https://i.pravatar.cc/400?img=17",
+      "bio": "Runs half marathons, then eats a whole biryani.",
+      "city": "Chennai",
+      "interests": ["running", "biryani", "F1"]
+    },
+    {
+      "id": "p11",
+      "name": "Tara",
+      "age": 22,
+      "photo": "https://i.pravatar.cc/400?img=23",
+      "bio": "Law student. I read the terms and conditions.",
+      "city": "Bangalore",
+      "college": "NLSIU",
+      "interests": ["books", "theatre", "baking"]
+    },
+    {
+      "id": "p12",
+      "name": "Dev",
+      "age": 26,
+      "photo": "https://i.pravatar.cc/400?img=18",
+      "bio": "Stand-up comic in training. Laugh at my jokes please.",
+      "city": "Mumbai",
+      "interests": ["comedy", "open mics", "coffee"]
+    },
+    {
+      "id": "p13",
+      "name": "Nisha",
+      "age": 23,
+      "photo": "https://i.pravatar.cc/400?img=24",
+      "bio": "Plant collector. Currently at 47 and counting.",
+      "city": "Pune",
+      "interests": ["plants", "pottery", "jazz"]
+    },
+    {
+      "id": "p14",
+      "name": "Aditya",
+      "age": 25,
+      "photo": "https://i.pravatar.cc/400?img=33",
+      "bio": "Engineer who would rather be a chef.",
+      "city": "Noida",
+      "interests": ["cooking", "gaming", "badminton"]
+    },
+    {
+      "id": "p15",
+      "name": "Riya",
+      "age": 22,
+      "photo": "https://i.pravatar.cc/400?img=25",
+      "bio": "Third floor, hostel B. You may have seen me at the canteen.",
+      "city": "Manipal",
+      "college": "Manipal University",
+      "interests": ["dance", "music", "canteen gossip"]
+    },
+    {
+      "id": "p16",
+      "name": "Kunal",
+      "age": 24,
+      "photo": "https://i.pravatar.cc/400?img=51",
+      "bio": "Photographer. I will make you walk 10 km for one sunset.",
+      "city": "Jaipur",
+      "interests": ["photography", "sunsets", "travel"]
+    },
+    {
+      "id": "p17",
+      "name": "Pooja",
+      "age": 26,
+      "photo": "https://i.pravatar.cc/400?img=26",
+      "bio": "Doctor on night shifts. Coffee is my blood type.",
+      "city": "Lucknow",
+      "interests": ["coffee", "novels", "swimming"]
+    },
+    {
+      "id": "p18",
+      "name": "Siddharth",
+      "age": 23,
+      "photo": "https://i.pravatar.cc/400?img=52",
+      "bio": "Learning Japanese for no reason at all.",
+      "city": "Kolkata",
+      "college": "Jadavpur University",
+      "interests": ["languages", "manga", "football"]
+    },
+    {
+      "id": "p19",
+      "name": "Myra",
+      "age": 24,
+      "photo": "https://i.pravatar.cc/400?img=29",
+      "bio": "Startup marketer. I name things for a living.",
+      "city": "Bangalore",
+      "interests": ["branding", "brunch", "pilates"]
+    },
+    {
+      "id": "p20",
+      "name": "Yash",
+      "age": 27,
+      "photo": "https://i.pravatar.cc/400?img=53",
+      "bio": "Bikes, mountains and bad puns.",
+      "city": "Chandigarh",
+      "interests": ["motorbikes", "mountains", "puns"]
+    },
+    {
+      "id": "p21",
+      "name": "Zoya",
+      "age": 21,
+      "photo": "https://i.pravatar.cc/400?img=31",
+      "bio": "Economics student who budgets everything except books.",
+      "city": "Delhi",
+      "college": "SRCC",
+      "interests": ["books", "economics", "thrifting"]
+    },
+    {
+      "id": "p22",
+      "name": "Neel",
+      "age": 25,
+      "photo": "https://i.pravatar.cc/400?img=54",
+      "bio": "Product designer. Will redesign your menu card for free.",
+      "city": "Gurgaon",
+      "interests": ["design", "board games", "music"]
+    },
+    {
+      "id": "p23",
+      "name": "Kiara",
+      "age": 23,
+      "photo": "https://i.pravatar.cc/400?img=32",
+      "bio": "Classical dancer who secretly loves heavy metal.",
+      "city": "Chennai",
+      "interests": ["bharatanatyam", "metal", "temples"]
+    },
+    {
+      "id": "p24",
+      "name": "Rehan",
+      "age": 26,
+      "photo": "https://i.pravatar.cc/400?img=56",
+      "bio": "Data scientist. I can predict everything except my own mood.",
+      "city": "Hyderabad",
+      "interests": ["data", "biryani", "tennis"]
+    },
+    {
+      "id": "p25",
+      "name": "Avni",
+      "age": 22,
+      "photo": "https://i.pravatar.cc/400?img=38",
+      "bio": "Writes short stories about people she meets.",
+      "city": "Dehradun",
+      "college": "Doon University",
+      "interests": ["writing", "hills", "tea"]
+    },
+    {
+      "id": "p26",
+      "name": "Ishaan",
+      "age": 24,
+      "photo": "https://i.pravatar.cc/400?img=57",
+      "bio": "Basketball every evening. Ask me about my jump shot.",
+      "city": "Mumbai",
+      "interests": ["basketball", "sneakers", "hip hop"]
+    },
+    {
+      "id": "p27",
+      "name": "Sana",
+      "age": 25,
+      "photo": "https://i.pravatar.cc/400?img=39",
+      "bio": "Journalist. I ask a lot of questions, sorry in advance.",
+      "city": "Kolkata",
+      "interests": ["news", "street food", "films"]
+    },
+    {
+      "id": "p28",
+      "name": "Varun",
+      "age": 23,
+      "photo": "https://i.pravatar.cc/400?img=59",
+      "bio": "MBA student who still watches cartoons.",
+      "city": "Ahmedabad",
+      "college": "IIM Ahmedabad",
+      "interests": ["cartoons", "investing", "squash"]
+    },
+    {
+      "id": "p29",
+      "name": "Aisha",
+      "age": 24,
+      "photo": "https://i.pravatar.cc/400?img=44",
+      "bio": "Baker. My brownies have ended at least two arguments.",
+      "city": "Pune",
+      "interests": ["baking", "k-dramas", "cats"]
+    },
+    {
+      "id": "p30",
+      "name": "Karan",
+      "age": 26,
+      "photo": "https://i.pravatar.cc/400?img=60",
+      "bio": "Teaches kids to code on Saturdays.",
+      "city": "Indore",
+      "interests": ["teaching", "coding", "street food"]
+    },
+    {
+      "id": "p31",
+      "name": "Mahi",
+      "age": 22,
+      "photo": "https://i.pravatar.cc/400?img=45",
+      "bio": "Fashion student. I notice your shoes first.",
+      "city": "Delhi",
+      "college": "NIFT Delhi",
+      "interests": ["fashion", "thrifting", "pop music"]
+    },
+    {
+      "id": "p32",
+      "name": "Om",
+      "age": 25,
+      "photo": "https://i.pravatar.cc/400?img=61",
+      "bio": "Mountain guide. Happiest above 4000 metres.",
+      "city": "Manali",
+      "interests": ["mountaineering", "camping", "stargazing"]
+    }
+  ],
+  "likedBy": ["p2", "p4", "p5", "p8", "p11", "p13", "p16", "p19", "p22"],
+  "swipes": [],
+  "matches": []
+}
